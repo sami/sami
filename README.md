@@ -1,6 +1,6 @@
 # Hi, I'm Sami
 
-Muslim, developer, London. I build apps.
+Muslim, London. Learning AI engineering and building apps.
 
 I also write Building the Web, a guide from your first HTML page to a deployed full-stack app.
 
