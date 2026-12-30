@@ -1,8 +1,8 @@
 # Hi, I'm Sami
 
-Full-Stack Web Developer in London.
+Muslim, developer, London. I build apps.
 
-I build web apps and write Building the Web, a guide from your first HTML page to a deployed full-stack app.
+I also write Building the Web, a guide from your first HTML page to a deployed full-stack app.
 
 **Now building**
 - [web-projects](https://github.com/sami/web-projects): web projects from responsive pages to full-stack apps, each with notes on how it works
@@ -10,4 +10,4 @@ I build web apps and write Building the Web, a guide from your first HTML page t
 
 **Stack:** HTML, CSS, JavaScript, TypeScript, React, Astro, Node.js, Python, PostgreSQL
 
-**Find me:** [sami.codes](https://sami.codes) · [Blog](https://sami.codes/blog) · [X](https://x.com/made_by_sami)
+**Find me:** [sami.codes](https://sami.codes) · [Blog](https://sami.codes/blog) · [X](https://x.com/samidotcodes)
