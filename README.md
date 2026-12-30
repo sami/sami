@@ -1,6 +1,6 @@
 # Hi, I'm Sami
 
-Muslim, London. Learning AI engineering and building apps.
+Muslim, London. I run Noor Labs. I build websites and apps with AI.
 
 I also write Building the Web, a guide from your first HTML page to a deployed full-stack app.
 
